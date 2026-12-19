@@ -1,0 +1,56 @@
+.header{
+    display :flex;
+    justify-content: space-between;
+    border: 1px solid black;
+}
+
+.logo{
+    height: 100px;
+    width: 100px;
+    
+    margin: 5px;
+    display: flex;
+}
+
+.nav-items ul{
+    display: flex;
+    
+}
+
+.header ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px;
+    margin: 5px;
+ 
+}
+
+.header ul li:hover{
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: large;
+    font-display: swap;
+}
+
+.res-card{
+    height: 350px;
+    width: 200px;
+    border: 2px solid #f7c327;
+    
+}
+
+.res-card img{
+    height: 200px;
+    width: 180px;
+    padding: 2px;
+    text-align: center;
+    margin: auto;
+   
+
+
+}
+
+.res-card{
+    text-align: center;
+}
+
